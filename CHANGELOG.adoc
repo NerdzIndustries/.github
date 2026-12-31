@@ -2,6 +2,6 @@
 
 == 2026-12-31
 
+* Redesigned live Nerdz Industries brand mark to thick-rimmed taped nerd glasses with a faceted machined copper bowtie (`2026-12-31-glasses-bowtie`), regenerated 500 px / 256 px PNGs and multi-size ICO, and archived the initial isometric hexagon family (`2026-12-31-isometric-hex`) intact for future reuse.
 * Bootstrapped `NerdzIndustries` GitHub organization (`product-org` profile with imported homepage `https://nerdz.industries`).
-* Added canonical isometric hexagon logo family (`mark`, `glyph`, `mono`, 500 px PNG, 256 px PNG, multi-size ICO) under `profile/assets/` and archived revision `2026-12-31-isometric-hex`.
-* Added minimal public `profile/README.md`, allow-list `.gitignore`, monthly grouped `.github/dependabot.yml`, and `encoding-guard.yml` caller workflow.
+* Added canonical logo assets under `profile/assets/`, minimal public `profile/README.md`, allow-list `.gitignore`, monthly grouped `.github/dependabot.yml`, `encoding-guard.yml`, and `AGENT-RULES.md`.

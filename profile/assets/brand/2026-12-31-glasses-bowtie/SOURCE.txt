@@ -1,0 +1,4 @@
+revision: 2026-12-31-glasses-bowtie
+note: Thick-rimmed nerd glasses with taped bridge and machined copper bowtie
+source: NerdzIndustries/.github/profile/assets/logo-*.svg
+exported: 2026-12-31T09:17:00Z

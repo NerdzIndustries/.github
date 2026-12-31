@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Nerdz Industries">
+  <title>Nerdz Industries</title>
+  <defs>
+    <!-- Deep Slate Ink tile & hairline bevel rim -->
+    <linearGradient id="ni-tile-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17202C"/>
+      <stop offset="55%" stop-color="#0F141C"/>
+      <stop offset="100%" stop-color="#0C1017"/>
+    </linearGradient>
+    <linearGradient id="ni-tile-rim" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F7FA" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#3DBAC9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1F2937" stop-opacity="0.75"/>
+    </linearGradient>
+    <!-- Independent left & right optical slate lens tints + crisp diagonal sheens -->
+    <linearGradient id="ni-lens-glass-l" x1="16" y1="23" x2="48" y2="51.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142433" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#080C12" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="ni-lens-glass-r" x1="80" y1="23" x2="112" y2="51.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142433" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#080C12" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="ni-lens-glint-l" x1="17" y1="23" x2="31" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F7FA" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#3DBAC9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#3DBAC9" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="ni-lens-glint-r" x1="81" y1="23" x2="95" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F7FA" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#3DBAC9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#3DBAC9" stop-opacity="0.0"/>
+    </linearGradient>
+    <!-- Clinical Teal glasses frame gradients -->
+    <linearGradient id="ni-frame-main" x1="8" y1="14" x2="120" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3DBAC9"/>
+      <stop offset="48%" stop-color="#239EAE"/>
+      <stop offset="100%" stop-color="#146D7A"/>
+    </linearGradient>
+    <linearGradient id="ni-frame-bevel" x1="8" y1="14" x2="120" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F7FA" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#F5F7FA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F5F7FA" stop-opacity="0.12"/>
+    </linearGradient>
+    <!-- Crisp layered white/ivory tape wrap -->
+    <linearGradient id="ni-tape-top" x1="55" y1="17" x2="73" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F7FA"/>
+      <stop offset="100%" stop-color="#E1EBF4"/>
+    </linearGradient>
+    <linearGradient id="ni-tape-bot" x1="55" y1="25" x2="73" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8EFF6"/>
+      <stop offset="100%" stop-color="#CBD8E6"/>
+    </linearGradient>
+    <!-- Machined Copper bowtie gradients -->
+    <linearGradient id="ni-bow-lu" x1="22" y1="76" x2="55" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E78D4B"/>
+      <stop offset="100%" stop-color="#DC7A34"/>
+    </linearGradient>
+    <linearGradient id="ni-bow-ll" x1="22" y1="95" x2="55" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8621C"/>
+      <stop offset="100%" stop-color="#A44A0E"/>
+    </linearGradient>
+    <linearGradient id="ni-bow-ru" x1="73" y1="76" x2="106" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DC7A34"/>
+      <stop offset="100%" stop-color="#C6601A"/>
+    </linearGradient>
+    <linearGradient id="ni-bow-rl" x1="73" y1="95" x2="106" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B25211"/>
+      <stop offset="100%" stop-color="#96430C"/>
+    </linearGradient>
+    <linearGradient id="ni-knot-tl" x1="55" y1="83" x2="64" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E78D4B"/>
+      <stop offset="100%" stop-color="#DC7A34"/>
+    </linearGradient>
+    <linearGradient id="ni-knot-tr" x1="64" y1="83" x2="73" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D9752D"/>
+      <stop offset="100%" stop-color="#C45E19"/>
+    </linearGradient>
+    <linearGradient id="ni-knot-bl" x1="55" y1="95" x2="64" y2="107" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C25C17"/>
+      <stop offset="100%" stop-color="#A84C0F"/>
+    </linearGradient>
+    <linearGradient id="ni-knot-br" x1="64" y1="95" x2="73" y2="107" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A84C0F"/>
+      <stop offset="100%" stop-color="#96430C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded-square Deep Slate Ink tile with hairline bevel rim -->
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="url(#ni-tile-bg)"/>
+  <rect x="1.5" y="1.5" width="125" height="125" rx="26.5" fill="none" stroke="url(#ni-tile-rim)" stroke-width="1.5"/>
+
+  <!-- Optically centered emblem -->
+  <g transform="translate(64 65.5) scale(0.80) translate(-64 -64)">
+    <!-- Recessed optical dark slate lens interiors + symmetric restrained reflections -->
+    <g id="ni-lenses">
+      <path d="M19.5 23 H44.5 Q48.5 23 48.5 27 L47.5 44 Q46.5 51.5 39.5 51.5 H25.5 Q18.5 51.5 17.5 44 L16 27 Q16 23 19.5 23 Z" fill="url(#ni-lens-glass-l)"/>
+      <path d="M83.5 23 H108.5 Q112 23 112 27 L110.5 44 Q109.5 51.5 102.5 51.5 H88.5 Q81.5 51.5 80.5 44 L79.5 27 Q79.5 23 83.5 23 Z" fill="url(#ni-lens-glass-r)"/>
+      <polygon points="21,23.5 29.5,23.5 18.5,41 17,32.5" fill="url(#ni-lens-glint-l)"/>
+      <polygon points="85,23.5 93.5,23.5 82.5,41 81,32.5" fill="url(#ni-lens-glint-r)"/>
+    </g>
+
+    <!-- Thick-rimmed architectural glasses frame -->
+    <g id="ni-glasses">
+      <path fill="url(#ni-frame-main)" fill-rule="evenodd" d="M8 14 H48 Q53.5 14 55.5 19.5 L56.5 21 H71.5 L72.5 19.5 Q74.5 14 80 14 H120 Q124 14 124 18 V24.5 Q124 27.5 120.5 28.5 L119.5 29 L117 48.5 Q115.5 60 104 60 H85.5 Q74.5 60 72.5 49.5 L70.5 37 Q64 32 57.5 37 L55.5 49.5 Q53.5 60 42.5 60 H24 Q12.5 60 11 48.5 L8.5 29 L7.5 28.5 Q4 27.5 4 24.5 V18 Q4 14 8 14 Z M19.5 23 H44.5 Q48.5 23 48.5 27 L47.5 44 Q46.5 51.5 39.5 51.5 H25.5 Q18.5 51.5 17.5 44 L16 27 Q16 23 19.5 23 Z M83.5 23 H108.5 Q112 23 112 27 L110.5 44 Q109.5 51.5 102.5 51.5 H88.5 Q81.5 51.5 80.5 44 L79.5 27 Q79.5 23 83.5 23 Z"/>
+
+      <!-- Crisp machined top browline bevel highlights -->
+      <path d="M8 14 H48 Q51 14 53 16.5 H7.5 Q5.5 16.5 5.5 18.5 V17.5 Q5.5 14 8 14 Z" fill="url(#ni-frame-bevel)"/>
+      <path d="M80 14 H120 Q122.5 14 122.5 17.5 V18.5 Q122.5 16.5 120.5 16.5 H75 Q77 14 80 14 Z" fill="url(#ni-frame-bevel)"/>
+
+      <!-- Subtle contact shadows flanking the taped bridge -->
+      <rect x="53.5" y="19" width="2" height="17.5" rx="0.75" fill="#0C1017" fill-opacity="0.34"/>
+      <rect x="72.5" y="19" width="2" height="17.5" rx="0.75" fill="#0C1017" fill-opacity="0.34"/>
+
+      <!-- Crisp layered white/ivory tape wrap binding the nose bridge -->
+      <g id="ni-bridge-tape">
+        <path d="M55 28.5 L73 24.5 V34.5 Q73 37 70.5 37 H57.5 Q55 37 55 34.5 Z" fill="url(#ni-tape-bot)"/>
+        <path d="M57.5 17 H70.5 Q73 17 73 19.5 V24.5 L55 28.5 V19.5 Q55 17 57.5 17 Z" fill="url(#ni-tape-top)"/>
+        <path d="M55 28.5 L73 24.5 V26.2 L55 30.2 Z" fill="#7A91A8" fill-opacity="0.65"/>
+        <path d="M57.5 17 H70.5 Q72.5 17 72.8 18.8 H55.2 Q55.5 17 57.5 17 Z" fill="#FFFFFF" fill-opacity="0.88"/>
+      </g>
+    </g>
+
+    <!-- Faceted CNC-machined copper bowtie centered cleanly below -->
+    <g id="ni-bowtie">
+      <polygon points="26,76 55,89 55,95 22,95 22,80" fill="url(#ni-bow-lu)"/>
+      <polygon points="22,95 55,95 55,101 26,114 22,110" fill="url(#ni-bow-ll)"/>
+      <polygon points="26,76 55,89 55,91.2 26,78.4 22,82.4 22,80" fill="#F5F7FA" fill-opacity="0.26"/>
+      <polygon points="51.5,87.4 55,89 55,101 51.5,102.6" fill="#4A1D04" fill-opacity="0.32"/>
+
+      <polygon points="102,76 106,80 106,95 73,95 73,89" fill="url(#ni-bow-ru)"/>
+      <polygon points="73,95 106,95 106,110 102,114 73,101" fill="url(#ni-bow-rl)"/>
+      <polygon points="102,76 106,80 106,82.4 102,78.4 73,91.2 73,89" fill="#F5F7FA" fill-opacity="0.16"/>
+      <polygon points="73,89 76.5,87.4 76.5,102.6 73,101" fill="#4A1D04" fill-opacity="0.35"/>
+
+      <polygon points="59,83 64,83 64,95 55,95 55,87" fill="url(#ni-knot-tl)"/>
+      <polygon points="64,83 69,83 73,87 73,95 64,95" fill="url(#ni-knot-tr)"/>
+      <polygon points="55,95 64,95 64,107 59,107 55,103" fill="url(#ni-knot-bl)"/>
+      <polygon points="64,95 73,95 73,103 69,107 64,107" fill="url(#ni-knot-br)"/>
+      <polygon points="59,83 69,83 73,87 70.8,87 68,85.2 60,85.2 57.2,87 55,87" fill="#F5F7FA" fill-opacity="0.30"/>
+    </g>
+  </g>
+</svg>
