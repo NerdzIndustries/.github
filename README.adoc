@@ -1,0 +1,9 @@
+= Nerdz Industries (`.github`)
+
+Public GitHub organization profile and canonical brand assets for https://nerdz.industries[Nerdz Industries].
+
+* Visitor-facing org profile: `profile/README.md`
+* Live brand marks & avatar exports: `profile/assets/README.md`
+* Brand revision archive: `profile/assets/brand/README.md`
+* Agent rules pointer: `AGENT-RULES.md` (overlay: https://github.com/NerdzIndustries/agent-rules[NerdzIndustries/agent-rules])
+* Maintainer changelog: `CHANGELOG.adoc`

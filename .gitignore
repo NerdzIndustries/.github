@@ -1,0 +1,11 @@
+*
+!.gitignore
+!README.adoc
+!CHANGELOG.adoc
+!AGENT-RULES.md
+!profile/
+!profile/**
+!/.github/
+!/.github/dependabot.yml
+!/.github/workflows/
+!/.github/workflows/encoding-guard.yml

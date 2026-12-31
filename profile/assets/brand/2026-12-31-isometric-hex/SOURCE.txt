@@ -1,0 +1,4 @@
+revision: 2026-12-31-isometric-hex
+note: Initial canonical Nerdz Industries isometric hexagon mark family imported from nerdz.industries
+source: nerdz.industries/public/icons/nerdz-industries-*.svg
+exported: 2026-12-31T08:45:00Z

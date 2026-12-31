@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Nerdz Industries">
+  <title>Nerdz Industries</title>
+  <defs>
+    <linearGradient id="ni-tile-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17202C"/>
+      <stop offset="55%" stop-color="#0F141C"/>
+      <stop offset="100%" stop-color="#0C1017"/>
+    </linearGradient>
+    <linearGradient id="ni-tile-rim" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F7FA" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#3DBAC9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1F2937" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="ni-canopy" x1="16" y1="4" x2="112" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3DBAC9"/>
+      <stop offset="100%" stop-color="#229EAE"/>
+    </linearGradient>
+    <linearGradient id="ni-left" x1="12" y1="40" x2="59" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#28A6B6"/>
+      <stop offset="100%" stop-color="#167B8A"/>
+    </linearGradient>
+    <linearGradient id="ni-right" x1="69" y1="40" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2194A4"/>
+      <stop offset="100%" stop-color="#146D7A"/>
+    </linearGradient>
+    <linearGradient id="ni-core-top" x1="48" y1="45" x2="80" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DC7A34"/>
+      <stop offset="100%" stop-color="#C9651E"/>
+    </linearGradient>
+    <linearGradient id="ni-core-left" x1="48" y1="55" x2="64" y2="83" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7611B"/>
+      <stop offset="100%" stop-color="#B55412"/>
+    </linearGradient>
+    <linearGradient id="ni-core-right" x1="64" y1="55" x2="80" y2="83" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#AC4E10"/>
+      <stop offset="100%" stop-color="#96430C"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="url(#ni-tile-bg)"/>
+  <rect x="1.5" y="1.5" width="125" height="125" rx="26.5" fill="none" stroke="url(#ni-tile-rim)" stroke-width="1.5"/>
+  <g transform="translate(64 64) scale(0.72) translate(-64 -64)">
+    <polygon points="64,4 111,31.11 85,46.11 64,34 43,46.11 17,31.11" fill="url(#ni-canopy)"/>
+    <polygon points="12,39.77 38,54.77 38,79.01 59,91.12 59,121.12 12,94" fill="url(#ni-left)"/>
+    <polygon points="116,39.77 116,94 69,121.12 69,91.12 90,79.01 90,54.77" fill="url(#ni-right)"/>
+    <polygon points="64,45.54 80,54.77 64,64 48,54.77" fill="url(#ni-core-top)"/>
+    <polygon points="48,54.77 64,64 64,82.46 48,73.23" fill="url(#ni-core-left)"/>
+    <polygon points="80,54.77 80,73.23 64,82.46 64,64" fill="url(#ni-core-right)"/>
+  </g>
+</svg>
